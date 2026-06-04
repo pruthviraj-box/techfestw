@@ -1,0 +1,6 @@
+{
+  "name": "Techfest 2026",
+  "description": "Asia's Largest Science and Technology Festival official portal featuring mega-events, competitions, workshops, sponsor showcases, and merchandise store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
